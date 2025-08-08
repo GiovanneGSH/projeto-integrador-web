@@ -1,0 +1,149 @@
+:root {
+  --cor-primaria: #b672ff;
+  --cor-secundaria: #e381c9;
+
+  --cor-terciaria: #b774fb;
+
+  --cor-branca-fonte: #f1f7f6;
+
+  --cor-elementos: #f042ff;
+
+  --cor-contraste: black;
+
+  --gradiente-rosa: linear-gradient(to right, var(--cor-primaria), var(--cor-secundaria));
+
+  --fonte-principal: "Ubuntu", sans-serif;
+
+  --fonte-secundaria: "Roboto", sans-serif;
+
+  --peso-fonte: 400;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  height: 110px;
+}
+
+.menu {
+  font-family: var(--fonte-principal);
+  color: var(--cor-branca-fonte);
+  font-weight: var(--peso-fonte);
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo{
+    color: var(--cor-contraste);
+    cursor: pointer;
+}
+
+#logo:hover{
+    color: var(--cor-elementos);
+}
+
+.logo{
+    margin-left: 250px;
+}
+
+.botoes-nav{
+    margin-right: 250px;
+}
+
+.menu-nav a{
+  padding-left: 50px;
+  cursor: pointer;
+  color: var(--cor-contraste);
+}
+
+.menu-nav a:hover{
+   color: var(--cor-elementos);
+}
+
+#login {
+  background-color: var(--cor-elementos);
+  border: var(--cor-contraste);
+  margin-left: 20px;
+  padding: 10px;
+  height: 50px;
+  width: 80px;
+  border-radius: 10px;
+  color: var(--cor-branca-fonte);
+  font-family: var(--fonte-principal);
+  cursor: pointer;
+  font-family: var(--fonte-principal);
+  font-weight: var(--peso-fonte);
+}
+
+#login:hover{
+    background-color: var(--cor-branca-fonte);
+    color: var(--cor-elementos);
+}
+
+#cadastrar{
+    padding: 10px;
+    height: 150px;
+    width: 30px;
+    border-radius: 10px;
+    color: var(--cor-contraste);
+    cursor: pointer;    
+    
+}
+
+#cadastrar:hover {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-branca-fonte);
+}
+
+
+
+/* .inicio{
+    display: flex;
+    align-items: center;  
+    padding: 90px 200px; 
+    background-color: var(--cor-secundaria);
+} */
+
+main img {
+  height: 550px;
+  width: 670px;
+}
+
+/* .banner-inicio{
+    font-family: var(--fonte-principal);
+}
+
+.banner-inicio h1{
+    margin: 0;
+    font-size: 90px;
+}
+
+.banner-inicio p{
+    margin: 0;
+    font-size: 25px;
+} */
+
+#btn-agendar {
+  margin-top: 20px;
+  border-radius: 10px;
+  border-style: none;
+  font-weight: 600;
+  background-color: var(--cor-elementos);
+  color: var(--cor-branca-fonte);
+  height: 50px;
+  cursor: pointer;
+}
+
+#btn-agendar:hover {
+  background-color: var();
+}
+
+footer {
+  height: 90px;
+  padding: 30px;
+  background-image: var(--gradiente-rosa);
+}
